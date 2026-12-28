@@ -1,0 +1,14 @@
+{
+  "vatRate": 0.21,
+  "interpreting": {
+    "discountedRate": 90,
+    "standardRate": 95,
+    "discountedPartners": ["prs", "fa", "ps", "ur", "hi"]
+  },
+  "translation": {
+    "certifiedDiscountedRate": 0.15,
+    "standardRate": 0.18,
+    "certifiedDiscountedPartners": ["en", "ur", "prs"],
+    "urgency": { "standard": 0, "48h": 0.5, "24h": 1.0 }
+  }
+}
